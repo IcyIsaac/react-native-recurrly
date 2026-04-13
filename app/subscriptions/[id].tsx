@@ -8,7 +8,7 @@ const SubscriptionDetails = () => {
     return (
         <View>
             <Text>SubscriptionDetails: {id}</Text>
-            <Link href='/'>Go Back</Link>
+            <Link href='/Users/Public'>Go Back</Link>
         </View>
     )
 }
